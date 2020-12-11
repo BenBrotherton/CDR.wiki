@@ -1,3 +1,0 @@
-* Saeyang
-* Hadewe
-* Berchtold
